@@ -1,0 +1,1001 @@
+Model,Authentication_Latency_ms,Energy_Consumption_mJ_per_day,Privacy_Leakage_Index,Interoperability_Index
+Federated Learning + Edge,95.13,428.1,0.227,61.8
+Proposed Framework,118.14,443.69,0.158,70.8
+Baseline PKI,104.26,351.92,0.339,78.6
+Federated Learning + Edge,81.35,304.79,0.354,71.4
+Federated Learning + Edge,76.52,377.6,0.065,54.2
+Proposed Framework,97.38,309.34,0.157,62.0
+Baseline PKI,70.2,470.8,0.1,69.3
+Baseline PKI,117.47,358.19,0.185,69.2
+Federated Learning + Edge,107.69,328.08,0.242,89.7
+Blockchain Identity,82.96,361.08,0.105,56.1
+Federated Learning + Edge,64.3,269.17,0.158,75.1
+Federated Learning + Edge,110.31,291.7,0.15,84.9
+Federated Learning + Edge,88.28,422.02,0.271,92.7
+Federated Learning + Edge,108.57,310.59,0.257,66.0
+Proposed Framework,66.08,287.19,0.178,74.9
+Baseline PKI,81.01,382.2,0.268,75.7
+Proposed Framework,90.08,421.14,0.195,72.0
+Proposed Framework,90.7,393.14,0.223,69.0
+Proposed Framework,83.25,409.76,0.417,74.4
+Federated Learning + Edge,99.34,304.59,0.384,44.7
+Blockchain Identity,73.99,264.69,0.12,76.8
+Baseline PKI,87.86,440.08,0.333,71.3
+Blockchain Identity,91.8,330.64,0.331,67.8
+Proposed Framework,97.72,334.95,0.135,90.5
+Proposed Framework,100.67,429.69,0.332,63.3
+Blockchain Identity,73.13,383.37,0.404,66.0
+Blockchain Identity,66.99,377.35,0.138,89.9
+Blockchain Identity,109.17,479.9,0.158,61.7
+Proposed Framework,94.98,311.39,0.352,64.5
+Proposed Framework,78.77,405.67,0.277,68.5
+Baseline PKI,113.27,353.42,0.305,78.4
+Baseline PKI,91.74,366.12,0.284,72.1
+Proposed Framework,107.69,441.71,0.289,57.1
+Blockchain Identity,91.01,380.47,0.117,64.7
+Blockchain Identity,120.91,382.3,0.355,63.9
+Baseline PKI,116.33,414.35,0.367,69.2
+Proposed Framework,86.27,328.1,0.227,74.3
+Baseline PKI,104.57,299.65,0.246,74.2
+Baseline PKI,99.68,287.31,0.097,52.2
+Federated Learning + Edge,110.53,232.02,0.301,80.6
+Federated Learning + Edge,75.53,473.37,0.307,72.5
+Federated Learning + Edge,100.29,283.81,0.244,83.8
+Blockchain Identity,105.88,336.72,0.362,74.4
+Proposed Framework,63.62,333.39,0.217,81.0
+Proposed Framework,72.25,368.44,0.306,74.7
+Proposed Framework,59.41,398.94,0.148,83.5
+Proposed Framework,85.96,401.63,0.248,75.2
+Federated Learning + Edge,100.76,315.02,0.233,69.0
+Blockchain Identity,112.54,339.97,0.273,92.7
+Blockchain Identity,91.11,366.95,0.213,78.9
+Federated Learning + Edge,114.43,335.08,0.237,75.7
+Blockchain Identity,69.3,446.44,0.333,57.2
+Federated Learning + Edge,64.45,379.46,0.206,57.1
+Proposed Framework,89.17,394.09,0.089,72.9
+Federated Learning + Edge,95.76,389.77,0.425,71.5
+Proposed Framework,89.51,420.41,0.388,63.9
+Proposed Framework,58.99,360.86,0.121,71.4
+Baseline PKI,88.66,272.19,0.319,85.9
+Federated Learning + Edge,70.43,373.98,0.2,77.0
+Baseline PKI,100.05,310.92,0.276,58.6
+Federated Learning + Edge,95.5,318.28,0.279,68.9
+Federated Learning + Edge,75.9,385.18,0.227,62.0
+Baseline PKI,82.29,424.3,0.172,66.1
+Baseline PKI,74.11,351.28,0.181,65.9
+Federated Learning + Edge,89.06,368.53,0.158,65.2
+Blockchain Identity,104.33,452.13,0.167,57.4
+Proposed Framework,75.21,364.45,0.243,68.7
+Baseline PKI,97.56,506.1,0.178,64.4
+Proposed Framework,82.05,383.93,0.318,40.7
+Blockchain Identity,78.11,244.35,0.399,90.5
+Blockchain Identity,88.39,395.2,0.192,80.9
+Blockchain Identity,74.47,372.87,0.274,66.2
+Baseline PKI,81.7,427.39,0.3,70.2
+Blockchain Identity,72.03,390.39,0.297,58.3
+Baseline PKI,119.47,341.69,0.258,87.0
+Blockchain Identity,90.53,276.54,0.324,89.0
+Proposed Framework,79.5,337.46,0.298,71.6
+Proposed Framework,93.21,298.97,0.126,80.2
+Federated Learning + Edge,88.32,315.17,0.337,71.8
+Proposed Framework,86.69,385.31,0.339,56.6
+Federated Learning + Edge,99.21,450.19,0.174,65.9
+Proposed Framework,101.36,373.68,0.254,71.3
+Baseline PKI,82.04,278.25,0.318,65.5
+Proposed Framework,81.36,376.68,0.229,67.8
+Federated Learning + Edge,85.87,421.8,0.357,69.1
+Federated Learning + Edge,55.47,313.41,0.486,69.2
+Blockchain Identity,67.27,341.96,0.171,70.5
+Baseline PKI,110.5,350.88,0.112,59.4
+Proposed Framework,114.67,302.91,0.28,62.8
+Blockchain Identity,86.26,388.9,0.322,57.2
+Proposed Framework,98.65,342.74,0.227,79.8
+Proposed Framework,94.67,375.17,0.395,48.9
+Blockchain Identity,136.18,296.75,0.116,81.5
+Blockchain Identity,106.79,323.75,0.319,83.9
+Blockchain Identity,88.08,393.34,0.189,67.0
+Blockchain Identity,75.67,327.63,0.422,44.0
+Blockchain Identity,65.9,453.62,0.449,66.4
+Proposed Framework,93.05,326.02,0.173,69.4
+Blockchain Identity,78.65,363.48,0.195,59.9
+Baseline PKI,68.67,405.96,0.336,64.8
+Federated Learning + Edge,80.3,264.9,0.211,85.3
+Blockchain Identity,73.78,244.35,0.245,76.6
+Blockchain Identity,115.31,258.46,0.253,60.8
+Proposed Framework,103.22,425.76,0.058,54.0
+Blockchain Identity,89.88,316.89,0.249,66.7
+Blockchain Identity,112.2,503.49,0.181,67.9
+Blockchain Identity,91.16,316.15,0.201,75.0
+Proposed Framework,77.08,361.07,0.394,64.6
+Blockchain Identity,112.85,442.53,0.124,75.1
+Federated Learning + Edge,98.08,470.37,0.331,89.4
+Proposed Framework,74.44,473.69,0.222,78.2
+Federated Learning + Edge,87.14,422.5,0.222,69.5
+Proposed Framework,76.87,411.44,0.329,68.2
+Blockchain Identity,69.26,385.55,0.284,66.4
+Federated Learning + Edge,103.89,396.7,0.307,81.8
+Proposed Framework,118.64,316.93,0.347,63.7
+Baseline PKI,69.02,300.91,0.217,70.5
+Blockchain Identity,98.44,349.8,0.189,70.5
+Proposed Framework,80.24,339.79,0.141,65.0
+Baseline PKI,82.69,322.81,0.167,56.3
+Proposed Framework,81.11,391.78,0.545,73.2
+Baseline PKI,77.04,407.32,0.374,69.4
+Blockchain Identity,90.73,355.3,0.115,75.0
+Federated Learning + Edge,77.54,438.65,0.118,64.7
+Baseline PKI,94.06,281.5,0.298,82.2
+Proposed Framework,89.25,338.38,0.305,61.2
+Blockchain Identity,86.42,306.99,0.305,87.1
+Baseline PKI,76.39,238.01,0.225,52.5
+Proposed Framework,81.35,345.04,0.237,74.3
+Proposed Framework,101.33,342.7,0.283,74.8
+Proposed Framework,97.51,440.81,0.259,62.0
+Baseline PKI,75.34,387.85,0.028,74.2
+Baseline PKI,91.49,288.55,0.227,82.8
+Baseline PKI,101.27,461.25,0.165,47.8
+Federated Learning + Edge,64.96,423.26,0.268,75.0
+Baseline PKI,98.15,384.93,0.549,45.1
+Baseline PKI,80.06,336.41,0.287,60.3
+Baseline PKI,98.56,292.43,0.219,86.3
+Federated Learning + Edge,78.55,327.67,0.342,64.2
+Baseline PKI,62.93,415.32,0.298,58.3
+Proposed Framework,65.59,463.08,0.292,68.0
+Baseline PKI,90.72,442.59,0.311,90.7
+Proposed Framework,93.9,320.67,0.456,51.7
+Proposed Framework,76.44,282.82,0.137,59.5
+Proposed Framework,99.58,358.45,0.297,85.0
+Federated Learning + Edge,65.08,243.89,0.157,88.6
+Federated Learning + Edge,89.01,369.39,0.306,69.0
+Federated Learning + Edge,71.83,341.14,0.158,57.6
+Baseline PKI,80.22,322.04,0.208,91.0
+Proposed Framework,90.71,254.32,0.22,85.9
+Federated Learning + Edge,77.09,380.82,0.348,76.8
+Federated Learning + Edge,84.23,318.04,0.342,61.9
+Baseline PKI,105.09,279.8,0.125,69.5
+Federated Learning + Edge,81.35,177.66,0.255,68.4
+Baseline PKI,102.54,348.35,0.179,73.3
+Blockchain Identity,73.05,456.34,0.124,84.5
+Federated Learning + Edge,97.95,449.68,0.228,78.8
+Blockchain Identity,111.62,322.57,0.219,59.2
+Baseline PKI,52.93,313.87,0.493,83.8
+Proposed Framework,78.05,378.13,0.293,73.1
+Federated Learning + Edge,98.66,290.1,0.112,76.9
+Baseline PKI,86.95,368.11,0.194,84.7
+Proposed Framework,95.57,395.96,0.352,58.9
+Proposed Framework,80.94,423.62,0.459,69.6
+Blockchain Identity,91.3,343.99,0.091,64.7
+Baseline PKI,87.66,337.78,0.062,54.3
+Proposed Framework,107.52,297.32,0.437,73.5
+Federated Learning + Edge,93.82,300.39,0.289,95.1
+Federated Learning + Edge,95.06,336.41,0.163,51.6
+Blockchain Identity,83.82,372.04,0.303,69.7
+Proposed Framework,82.69,404.82,0.0,76.4
+Baseline PKI,83.51,301.81,0.25,71.2
+Federated Learning + Edge,95.92,439.56,0.283,68.9
+Proposed Framework,83.69,333.73,0.342,57.0
+Proposed Framework,94.35,348.72,0.149,72.3
+Blockchain Identity,121.13,305.17,0.259,62.4
+Federated Learning + Edge,103.07,204.55,0.157,48.1
+Federated Learning + Edge,85.11,403.04,0.276,81.9
+Baseline PKI,108.02,394.21,0.16,79.6
+Federated Learning + Edge,83.88,333.12,0.209,70.5
+Baseline PKI,59.43,354.02,0.15,72.3
+Federated Learning + Edge,74.88,380.96,0.315,80.7
+Blockchain Identity,61.94,256.25,0.336,72.2
+Federated Learning + Edge,84.73,318.26,0.227,79.0
+Baseline PKI,90.28,397.66,0.254,67.0
+Baseline PKI,115.15,274.74,0.105,83.1
+Blockchain Identity,94.9,367.61,0.22,73.2
+Federated Learning + Edge,86.71,268.61,0.245,71.9
+Federated Learning + Edge,102.44,377.99,0.512,57.3
+Blockchain Identity,56.83,347.86,0.139,72.9
+Federated Learning + Edge,93.53,253.09,0.396,61.7
+Federated Learning + Edge,101.56,419.88,0.35,63.6
+Baseline PKI,67.82,305.92,0.278,61.8
+Federated Learning + Edge,107.16,301.38,0.426,59.3
+Federated Learning + Edge,95.08,362.03,0.287,91.2
+Blockchain Identity,83.77,418.92,0.289,83.3
+Blockchain Identity,99.49,289.05,0.245,89.2
+Proposed Framework,124.06,353.7,0.372,57.8
+Baseline PKI,92.73,375.73,0.36,70.7
+Federated Learning + Edge,93.72,391.59,0.187,57.1
+Federated Learning + Edge,83.11,360.59,0.118,63.0
+Proposed Framework,77.25,327.98,0.23,60.8
+Federated Learning + Edge,102.46,300.34,0.17,82.4
+Baseline PKI,77.16,355.17,0.244,66.0
+Proposed Framework,91.07,285.67,0.374,80.7
+Baseline PKI,82.84,174.72,0.204,76.0
+Proposed Framework,97.18,376.19,0.246,93.0
+Proposed Framework,95.0,404.24,0.256,55.2
+Blockchain Identity,105.56,208.22,0.335,82.6
+Baseline PKI,82.35,289.42,0.025,81.5
+Federated Learning + Edge,85.95,387.15,0.189,60.3
+Federated Learning + Edge,75.32,473.45,0.271,80.1
+Baseline PKI,83.34,351.25,0.37,73.4
+Federated Learning + Edge,95.66,306.32,0.201,67.7
+Federated Learning + Edge,101.35,339.03,0.062,61.8
+Baseline PKI,76.17,432.49,0.312,62.8
+Proposed Framework,103.04,311.24,0.186,90.5
+Baseline PKI,110.33,302.05,0.131,70.0
+Proposed Framework,96.2,321.04,0.188,77.8
+Federated Learning + Edge,118.15,292.8,0.232,62.1
+Federated Learning + Edge,78.39,357.36,0.19,62.2
+Federated Learning + Edge,71.33,447.48,0.029,80.8
+Blockchain Identity,63.32,369.38,0.34,56.5
+Proposed Framework,112.44,334.86,0.377,65.8
+Blockchain Identity,99.82,332.49,0.315,70.3
+Blockchain Identity,89.17,256.21,0.136,71.1
+Baseline PKI,94.2,402.99,0.23,68.2
+Blockchain Identity,73.12,345.33,0.249,74.0
+Baseline PKI,126.69,339.17,0.31,76.9
+Baseline PKI,91.94,541.59,0.317,77.3
+Blockchain Identity,91.64,367.93,0.177,60.1
+Proposed Framework,100.89,304.89,0.258,67.2
+Proposed Framework,97.22,324.42,0.296,81.9
+Proposed Framework,93.36,418.91,0.396,78.9
+Proposed Framework,78.14,356.8,0.32,56.3
+Proposed Framework,97.07,263.7,0.329,73.5
+Blockchain Identity,118.23,405.15,0.258,50.2
+Blockchain Identity,110.18,309.91,0.391,70.5
+Federated Learning + Edge,113.9,462.4,0.291,89.0
+Proposed Framework,82.33,414.8,0.164,60.5
+Blockchain Identity,75.16,323.16,0.39,61.7
+Federated Learning + Edge,88.11,426.86,0.32,77.6
+Proposed Framework,90.84,354.07,0.206,54.6
+Baseline PKI,106.41,401.17,0.202,63.7
+Federated Learning + Edge,64.61,379.08,0.28,76.0
+Blockchain Identity,112.94,299.22,0.296,63.7
+Baseline PKI,87.63,311.39,0.27,67.6
+Baseline PKI,83.6,411.8,0.281,77.4
+Baseline PKI,74.82,329.91,0.42,74.2
+Federated Learning + Edge,65.18,325.78,0.357,72.7
+Blockchain Identity,102.35,292.69,0.269,66.6
+Baseline PKI,91.1,375.42,0.344,73.7
+Proposed Framework,70.65,473.75,0.147,68.8
+Baseline PKI,70.57,285.95,0.29,74.6
+Baseline PKI,84.96,351.45,0.431,65.0
+Federated Learning + Edge,115.04,434.73,0.228,68.2
+Federated Learning + Edge,86.11,345.22,0.165,60.1
+Blockchain Identity,67.45,377.14,0.185,69.6
+Proposed Framework,86.31,286.26,0.141,61.9
+Federated Learning + Edge,85.91,375.7,0.172,58.9
+Baseline PKI,49.55,338.77,0.213,72.6
+Blockchain Identity,89.19,409.14,0.109,72.1
+Baseline PKI,86.54,421.24,0.252,77.8
+Baseline PKI,100.44,505.37,0.34,65.7
+Federated Learning + Edge,117.73,384.78,0.159,74.1
+Blockchain Identity,106.9,369.55,0.402,75.5
+Proposed Framework,85.97,361.66,0.301,74.4
+Proposed Framework,73.4,328.81,0.353,61.7
+Federated Learning + Edge,128.6,370.31,0.184,71.5
+Federated Learning + Edge,90.89,332.28,0.335,73.6
+Blockchain Identity,90.21,360.11,0.141,70.1
+Proposed Framework,89.64,429.06,0.339,49.1
+Proposed Framework,92.97,289.61,0.267,71.6
+Proposed Framework,87.83,418.39,0.305,92.1
+Baseline PKI,81.4,429.03,0.132,66.4
+Proposed Framework,81.8,342.92,0.16,62.7
+Baseline PKI,89.51,222.69,0.31,73.7
+Blockchain Identity,81.85,313.53,0.155,73.1
+Baseline PKI,79.31,427.82,0.296,81.9
+Blockchain Identity,91.6,348.63,0.113,57.4
+Proposed Framework,86.18,290.04,0.335,77.3
+Proposed Framework,112.56,319.71,0.127,75.9
+Blockchain Identity,50.24,400.44,0.305,68.6
+Federated Learning + Edge,106.37,382.8,0.313,73.4
+Blockchain Identity,108.69,335.66,0.18,80.3
+Federated Learning + Edge,58.9,327.99,0.308,78.7
+Baseline PKI,84.86,326.49,0.276,58.6
+Baseline PKI,84.43,294.66,0.196,78.2
+Baseline PKI,68.89,446.92,0.149,69.4
+Proposed Framework,78.33,330.66,0.054,70.7
+Baseline PKI,73.34,423.03,0.285,70.7
+Federated Learning + Edge,116.28,441.28,0.094,68.5
+Baseline PKI,104.04,409.9,0.26,81.9
+Blockchain Identity,109.07,324.1,0.224,69.2
+Blockchain Identity,100.83,374.22,0.318,58.8
+Proposed Framework,73.06,348.55,0.22,66.1
+Blockchain Identity,82.13,295.78,0.217,71.8
+Federated Learning + Edge,97.34,369.46,0.323,82.3
+Baseline PKI,71.67,279.26,0.284,76.0
+Proposed Framework,100.69,421.26,0.282,61.5
+Baseline PKI,86.4,322.12,0.297,94.9
+Baseline PKI,84.38,362.07,0.096,72.6
+Federated Learning + Edge,100.66,367.0,0.326,82.8
+Blockchain Identity,96.66,334.47,0.311,68.5
+Blockchain Identity,84.59,385.2,0.148,75.3
+Baseline PKI,107.39,321.51,0.226,78.4
+Proposed Framework,73.78,402.28,0.246,82.2
+Blockchain Identity,99.24,269.24,0.237,80.6
+Proposed Framework,98.9,357.58,0.283,78.7
+Blockchain Identity,85.36,466.34,0.393,66.8
+Proposed Framework,94.89,289.98,0.358,64.3
+Federated Learning + Edge,71.23,309.34,0.119,73.3
+Proposed Framework,103.86,380.83,0.312,79.3
+Federated Learning + Edge,87.23,360.77,0.383,67.8
+Federated Learning + Edge,82.16,371.04,0.289,80.7
+Proposed Framework,105.74,379.35,0.359,84.5
+Federated Learning + Edge,79.43,388.08,0.451,60.8
+Baseline PKI,68.87,416.58,0.352,61.6
+Federated Learning + Edge,66.65,374.59,0.275,68.6
+Blockchain Identity,99.09,335.52,0.355,73.1
+Proposed Framework,70.79,390.35,0.264,64.8
+Baseline PKI,116.32,463.99,0.252,83.5
+Proposed Framework,58.77,342.04,0.215,74.2
+Blockchain Identity,115.45,291.53,0.406,70.4
+Blockchain Identity,93.17,416.42,0.168,55.6
+Blockchain Identity,88.55,342.78,0.403,56.8
+Federated Learning + Edge,81.83,219.64,0.3,72.8
+Federated Learning + Edge,95.99,400.85,0.11,48.7
+Proposed Framework,89.44,317.88,0.287,80.1
+Proposed Framework,106.55,344.57,0.04,68.4
+Baseline PKI,91.71,369.92,0.313,100.0
+Baseline PKI,92.25,361.43,0.339,93.1
+Proposed Framework,84.55,392.57,0.191,68.2
+Federated Learning + Edge,89.15,323.87,0.262,68.9
+Blockchain Identity,94.62,380.79,0.445,80.0
+Proposed Framework,64.35,334.43,0.199,87.0
+Baseline PKI,69.78,394.33,0.144,53.6
+Federated Learning + Edge,101.15,386.92,0.398,52.1
+Proposed Framework,92.56,293.87,0.446,63.8
+Proposed Framework,87.24,415.16,0.25,75.8
+Federated Learning + Edge,90.28,317.84,0.351,75.0
+Proposed Framework,95.21,398.48,0.384,80.7
+Federated Learning + Edge,81.9,372.04,0.176,58.0
+Blockchain Identity,78.33,460.29,0.201,46.8
+Federated Learning + Edge,92.94,336.59,0.373,78.6
+Federated Learning + Edge,75.32,329.04,0.419,61.7
+Federated Learning + Edge,96.12,348.83,0.306,49.8
+Proposed Framework,64.46,331.81,0.162,71.5
+Proposed Framework,105.44,398.0,0.449,77.9
+Federated Learning + Edge,97.09,253.02,0.197,68.8
+Proposed Framework,93.84,286.78,0.216,65.4
+Baseline PKI,104.74,285.93,0.284,68.4
+Baseline PKI,114.98,407.02,0.405,66.3
+Proposed Framework,105.22,452.64,0.335,56.5
+Proposed Framework,62.39,343.73,0.291,62.9
+Federated Learning + Edge,70.81,339.87,0.296,75.2
+Blockchain Identity,80.63,354.2,0.254,73.2
+Proposed Framework,90.39,419.71,0.306,71.7
+Baseline PKI,97.76,294.36,0.0,60.0
+Federated Learning + Edge,79.11,364.3,0.22,68.2
+Proposed Framework,92.8,408.51,0.274,48.2
+Baseline PKI,78.67,380.07,0.135,71.8
+Baseline PKI,80.83,361.37,0.289,84.3
+Blockchain Identity,68.9,410.06,0.23,55.3
+Federated Learning + Edge,76.15,187.81,0.426,64.1
+Federated Learning + Edge,69.72,390.67,0.407,73.3
+Blockchain Identity,75.36,310.76,0.203,82.5
+Blockchain Identity,105.8,240.16,0.235,65.5
+Federated Learning + Edge,75.76,380.67,0.243,63.1
+Federated Learning + Edge,129.49,432.42,0.205,50.3
+Proposed Framework,97.4,341.75,0.27,71.0
+Proposed Framework,92.77,407.17,0.174,90.4
+Blockchain Identity,77.12,446.74,0.137,72.8
+Proposed Framework,100.5,428.89,0.312,69.8
+Baseline PKI,81.37,448.4,0.313,73.2
+Proposed Framework,91.83,394.53,0.17,69.9
+Proposed Framework,128.4,354.53,0.34,61.9
+Baseline PKI,88.56,253.88,0.187,78.2
+Blockchain Identity,107.24,335.24,0.275,72.3
+Baseline PKI,79.45,299.41,0.332,70.2
+Proposed Framework,89.48,480.26,0.247,60.2
+Blockchain Identity,116.56,339.45,0.295,83.0
+Proposed Framework,80.6,357.39,0.198,76.6
+Baseline PKI,117.19,383.09,0.23,64.5
+Baseline PKI,100.62,352.62,0.229,80.0
+Proposed Framework,81.56,451.7,0.175,65.0
+Federated Learning + Edge,99.49,312.64,0.232,62.2
+Federated Learning + Edge,104.59,361.68,0.095,62.4
+Baseline PKI,99.33,305.45,0.201,52.3
+Baseline PKI,66.45,270.8,0.222,74.7
+Federated Learning + Edge,79.09,313.29,0.224,51.7
+Federated Learning + Edge,86.29,347.78,0.226,57.7
+Proposed Framework,88.88,324.24,0.244,49.2
+Proposed Framework,99.31,308.45,0.298,69.1
+Federated Learning + Edge,92.67,265.62,0.337,68.5
+Proposed Framework,69.97,345.01,0.185,66.7
+Proposed Framework,95.7,259.72,0.13,59.6
+Blockchain Identity,99.16,395.6,0.146,58.3
+Proposed Framework,98.4,354.95,0.201,74.6
+Baseline PKI,106.21,262.55,0.215,64.5
+Proposed Framework,102.51,331.45,0.173,73.2
+Proposed Framework,96.89,304.87,0.12,61.1
+Federated Learning + Edge,88.95,369.15,0.204,71.8
+Baseline PKI,65.09,430.43,0.268,83.0
+Proposed Framework,96.44,237.49,0.31,75.9
+Proposed Framework,93.12,356.9,0.194,65.9
+Blockchain Identity,94.07,340.39,0.209,72.6
+Proposed Framework,70.85,390.28,0.157,67.6
+Proposed Framework,73.78,362.79,0.247,70.1
+Blockchain Identity,105.8,304.88,0.165,66.7
+Federated Learning + Edge,89.41,330.86,0.307,68.4
+Proposed Framework,100.22,302.24,0.071,72.1
+Blockchain Identity,90.42,414.56,0.214,60.1
+Baseline PKI,90.45,351.28,0.28,59.8
+Federated Learning + Edge,104.07,464.07,0.268,56.1
+Baseline PKI,82.26,346.36,0.519,54.0
+Baseline PKI,91.44,307.5,0.285,57.8
+Blockchain Identity,83.07,259.18,0.15,71.6
+Proposed Framework,83.48,241.81,0.24,61.1
+Blockchain Identity,85.36,254.95,0.072,75.1
+Blockchain Identity,93.33,366.03,0.242,70.3
+Blockchain Identity,82.82,380.52,0.167,50.3
+Blockchain Identity,108.84,255.13,0.342,76.5
+Federated Learning + Edge,76.58,403.7,0.195,78.1
+Proposed Framework,87.2,321.02,0.238,60.1
+Baseline PKI,83.4,358.81,0.186,74.2
+Baseline PKI,111.7,446.73,0.424,61.4
+Proposed Framework,92.95,403.81,0.218,71.0
+Baseline PKI,105.48,333.89,0.433,57.4
+Proposed Framework,67.72,296.53,0.331,52.1
+Baseline PKI,94.01,220.89,0.298,66.2
+Blockchain Identity,103.34,306.85,0.287,68.8
+Baseline PKI,91.23,337.33,0.289,66.0
+Proposed Framework,105.98,290.77,0.057,58.2
+Proposed Framework,82.24,342.12,0.222,66.0
+Proposed Framework,111.14,354.61,0.335,72.7
+Proposed Framework,124.48,336.51,0.245,69.6
+Proposed Framework,84.56,311.0,0.109,71.8
+Federated Learning + Edge,83.32,360.12,0.245,63.3
+Federated Learning + Edge,111.8,376.52,0.42,81.7
+Baseline PKI,113.69,284.58,0.375,58.2
+Proposed Framework,82.16,434.66,0.244,74.9
+Baseline PKI,83.7,344.08,0.345,81.8
+Proposed Framework,85.77,351.13,0.213,74.8
+Proposed Framework,69.83,392.49,0.08,68.0
+Federated Learning + Edge,76.22,363.99,0.158,64.7
+Federated Learning + Edge,74.94,407.19,0.406,80.4
+Blockchain Identity,78.48,367.23,0.223,55.8
+Federated Learning + Edge,89.48,313.25,0.226,60.3
+Blockchain Identity,93.51,371.69,0.22,66.0
+Blockchain Identity,113.26,281.38,0.44,82.4
+Blockchain Identity,75.02,356.51,0.413,73.8
+Blockchain Identity,104.76,348.01,0.472,60.3
+Blockchain Identity,86.79,337.51,0.234,66.9
+Baseline PKI,89.26,342.29,0.28,63.9
+Federated Learning + Edge,100.12,237.09,0.098,62.9
+Blockchain Identity,73.16,317.08,0.398,79.8
+Proposed Framework,95.74,355.57,0.133,56.3
+Federated Learning + Edge,92.5,359.59,0.272,86.1
+Federated Learning + Edge,97.39,288.34,0.14,78.3
+Blockchain Identity,94.34,425.94,0.191,80.9
+Baseline PKI,126.83,298.03,0.166,65.4
+Blockchain Identity,80.43,408.17,0.189,68.5
+Baseline PKI,82.04,375.63,0.196,55.7
+Proposed Framework,80.65,311.23,0.195,64.8
+Federated Learning + Edge,81.67,456.52,0.333,74.9
+Proposed Framework,80.44,278.38,0.14,83.0
+Baseline PKI,107.84,405.15,0.272,58.9
+Baseline PKI,111.31,410.03,0.372,66.3
+Proposed Framework,81.44,309.76,0.199,68.5
+Baseline PKI,77.51,433.55,0.178,56.0
+Proposed Framework,97.07,335.0,0.227,75.9
+Federated Learning + Edge,81.72,367.32,0.368,62.8
+Proposed Framework,99.49,365.62,0.269,68.0
+Federated Learning + Edge,93.04,341.94,0.197,65.5
+Proposed Framework,67.26,398.65,0.298,62.1
+Baseline PKI,113.21,397.61,0.14,69.9
+Proposed Framework,116.94,245.09,0.318,67.8
+Baseline PKI,80.81,428.26,0.291,66.3
+Proposed Framework,84.18,250.25,0.219,62.7
+Proposed Framework,94.29,411.95,0.166,73.2
+Blockchain Identity,95.02,417.6,0.161,86.5
+Baseline PKI,99.88,284.54,0.303,71.4
+Blockchain Identity,120.15,325.35,0.373,80.0
+Baseline PKI,87.35,283.66,0.186,56.1
+Blockchain Identity,78.03,337.1,0.296,71.6
+Federated Learning + Edge,69.31,331.52,0.041,59.0
+Proposed Framework,79.04,396.78,0.192,55.2
+Baseline PKI,89.5,428.62,0.247,62.6
+Baseline PKI,116.92,433.74,0.159,81.9
+Proposed Framework,82.24,316.27,0.156,79.5
+Baseline PKI,93.36,337.45,0.183,72.4
+Baseline PKI,89.75,248.99,0.279,54.7
+Blockchain Identity,107.83,301.65,0.231,68.0
+Baseline PKI,127.9,407.89,0.026,73.0
+Federated Learning + Edge,82.04,446.93,0.038,71.8
+Federated Learning + Edge,82.66,275.94,0.189,51.6
+Proposed Framework,105.66,314.45,0.296,61.1
+Baseline PKI,100.23,348.42,0.0,69.4
+Proposed Framework,117.7,366.81,0.2,75.4
+Federated Learning + Edge,98.76,301.42,0.197,48.0
+Baseline PKI,84.61,375.44,0.389,68.4
+Baseline PKI,98.86,321.57,0.211,71.4
+Proposed Framework,106.63,349.13,0.288,78.5
+Federated Learning + Edge,102.31,382.78,0.264,76.9
+Baseline PKI,97.61,350.39,0.037,75.8
+Proposed Framework,106.0,323.82,0.327,62.0
+Federated Learning + Edge,107.54,343.42,0.272,50.9
+Proposed Framework,110.73,344.7,0.301,66.1
+Blockchain Identity,99.73,327.8,0.643,80.0
+Baseline PKI,87.49,334.47,0.042,83.9
+Blockchain Identity,92.2,445.92,0.422,77.1
+Federated Learning + Edge,108.1,383.66,0.221,74.3
+Blockchain Identity,77.75,332.27,0.279,73.8
+Blockchain Identity,95.53,391.82,0.245,64.4
+Federated Learning + Edge,84.1,329.97,0.208,68.7
+Proposed Framework,90.43,420.39,0.193,86.7
+Blockchain Identity,109.18,372.18,0.283,60.6
+Proposed Framework,92.87,343.56,0.098,86.1
+Blockchain Identity,90.7,376.86,0.325,66.8
+Proposed Framework,69.6,255.75,0.208,83.3
+Federated Learning + Edge,101.19,282.39,0.137,55.9
+Blockchain Identity,99.68,278.36,0.205,75.9
+Federated Learning + Edge,122.45,358.58,0.376,62.6
+Blockchain Identity,85.38,453.95,0.196,55.8
+Federated Learning + Edge,93.29,483.88,0.286,72.2
+Federated Learning + Edge,93.74,388.28,0.177,80.1
+Blockchain Identity,113.66,380.05,0.326,61.6
+Blockchain Identity,88.57,241.94,0.319,55.0
+Blockchain Identity,94.19,317.44,0.435,69.1
+Baseline PKI,99.12,302.73,0.232,69.1
+Proposed Framework,92.8,312.75,0.317,75.5
+Baseline PKI,83.3,339.91,0.26,79.5
+Baseline PKI,92.91,321.67,0.38,69.4
+Federated Learning + Edge,106.1,231.24,0.178,88.6
+Blockchain Identity,74.6,394.87,0.325,72.2
+Proposed Framework,91.99,285.64,0.231,66.5
+Federated Learning + Edge,79.5,364.35,0.244,53.9
+Baseline PKI,107.93,474.44,0.259,67.4
+Blockchain Identity,67.15,294.84,0.275,66.6
+Federated Learning + Edge,81.62,198.18,0.238,79.6
+Blockchain Identity,95.66,332.84,0.271,74.6
+Federated Learning + Edge,113.48,416.06,0.408,58.2
+Blockchain Identity,89.01,467.5,0.349,71.7
+Baseline PKI,81.67,276.23,0.337,76.7
+Proposed Framework,118.22,379.8,0.204,85.3
+Baseline PKI,68.28,322.08,0.161,78.9
+Proposed Framework,57.02,343.64,0.346,77.6
+Blockchain Identity,96.6,508.66,0.338,70.6
+Federated Learning + Edge,82.47,259.82,0.397,73.9
+Baseline PKI,74.68,365.22,0.19,82.5
+Proposed Framework,100.63,378.06,0.227,56.7
+Baseline PKI,93.66,415.15,0.086,66.5
+Proposed Framework,81.54,355.88,0.211,62.3
+Baseline PKI,70.8,368.48,0.35,73.8
+Proposed Framework,103.09,326.5,0.203,82.3
+Proposed Framework,99.75,366.15,0.314,64.0
+Blockchain Identity,88.51,329.41,0.231,46.1
+Proposed Framework,117.7,387.29,0.282,65.9
+Blockchain Identity,73.95,327.82,0.135,79.1
+Proposed Framework,67.12,372.63,0.259,75.4
+Federated Learning + Edge,79.62,348.24,0.0,74.3
+Federated Learning + Edge,89.32,417.56,0.231,67.2
+Federated Learning + Edge,93.65,346.92,0.087,57.2
+Proposed Framework,86.38,243.62,0.371,75.2
+Blockchain Identity,95.28,425.72,0.328,61.7
+Blockchain Identity,71.23,295.66,0.297,91.8
+Proposed Framework,111.66,310.77,0.402,75.7
+Federated Learning + Edge,88.77,314.26,0.155,64.2
+Federated Learning + Edge,106.76,432.47,0.425,63.9
+Blockchain Identity,95.14,221.86,0.343,69.1
+Federated Learning + Edge,96.85,538.26,0.226,67.6
+Baseline PKI,98.55,413.36,0.364,81.2
+Blockchain Identity,96.72,363.39,0.139,71.9
+Federated Learning + Edge,99.64,346.71,0.168,62.7
+Blockchain Identity,109.94,367.13,0.189,88.9
+Baseline PKI,92.95,381.27,0.197,70.5
+Blockchain Identity,100.64,388.71,0.144,77.7
+Blockchain Identity,88.65,383.34,0.372,63.9
+Blockchain Identity,111.6,355.37,0.224,73.6
+Blockchain Identity,79.85,338.16,0.285,73.1
+Baseline PKI,117.01,340.92,0.193,51.1
+Proposed Framework,89.4,338.31,0.068,90.2
+Blockchain Identity,68.54,418.03,0.277,82.9
+Blockchain Identity,91.92,385.61,0.059,66.0
+Federated Learning + Edge,79.78,173.58,0.243,59.0
+Blockchain Identity,102.61,389.35,0.113,73.5
+Federated Learning + Edge,80.21,361.68,0.449,70.9
+Proposed Framework,83.31,348.88,0.341,73.6
+Baseline PKI,61.66,326.69,0.261,71.9
+Baseline PKI,83.22,417.45,0.376,75.1
+Proposed Framework,53.64,406.85,0.165,84.5
+Baseline PKI,66.24,303.63,0.304,75.7
+Proposed Framework,101.41,374.42,0.27,59.5
+Proposed Framework,101.79,291.7,0.276,83.6
+Proposed Framework,96.38,267.22,0.377,86.4
+Baseline PKI,75.5,312.4,0.323,100.0
+Federated Learning + Edge,89.28,401.74,0.279,58.8
+Proposed Framework,89.95,407.19,0.085,72.4
+Blockchain Identity,72.62,380.79,0.154,49.2
+Baseline PKI,112.55,393.51,0.238,75.5
+Proposed Framework,103.16,380.97,0.259,64.5
+Proposed Framework,86.69,311.51,0.137,89.2
+Blockchain Identity,90.4,375.92,0.491,62.3
+Federated Learning + Edge,93.13,398.02,0.402,53.1
+Federated Learning + Edge,59.37,395.26,0.31,65.3
+Federated Learning + Edge,86.29,421.33,0.257,50.2
+Proposed Framework,79.77,392.5,0.229,77.5
+Proposed Framework,74.98,371.09,0.155,49.3
+Proposed Framework,85.78,414.21,0.258,70.3
+Baseline PKI,116.97,348.41,0.276,49.2
+Blockchain Identity,99.61,297.09,0.126,66.8
+Proposed Framework,81.43,340.22,0.283,86.4
+Blockchain Identity,98.59,305.31,0.234,73.6
+Blockchain Identity,110.99,309.49,0.059,61.4
+Federated Learning + Edge,103.87,341.33,0.164,69.7
+Baseline PKI,90.89,302.45,0.209,70.2
+Proposed Framework,80.3,331.52,0.439,74.7
+Federated Learning + Edge,100.47,236.38,0.306,56.3
+Federated Learning + Edge,95.9,362.8,0.116,75.9
+Proposed Framework,103.43,350.07,0.299,43.0
+Blockchain Identity,99.53,300.97,0.095,63.7
+Federated Learning + Edge,105.74,389.55,0.358,65.1
+Blockchain Identity,81.97,406.25,0.203,76.3
+Baseline PKI,109.76,253.55,0.241,70.2
+Blockchain Identity,92.96,304.24,0.383,55.9
+Baseline PKI,121.13,303.85,0.121,60.2
+Blockchain Identity,79.66,293.61,0.11,72.0
+Federated Learning + Edge,116.04,399.77,0.192,69.2
+Federated Learning + Edge,92.97,338.37,0.354,64.2
+Baseline PKI,80.23,334.13,0.098,65.2
+Proposed Framework,82.74,229.77,0.0,77.0
+Baseline PKI,85.19,388.13,0.205,64.8
+Baseline PKI,96.36,275.64,0.305,69.1
+Blockchain Identity,97.84,353.6,0.37,91.7
+Blockchain Identity,81.39,366.64,0.204,55.8
+Baseline PKI,89.63,431.64,0.209,51.5
+Federated Learning + Edge,122.13,271.47,0.365,77.8
+Blockchain Identity,115.91,168.83,0.063,63.2
+Proposed Framework,96.54,361.03,0.211,66.8
+Blockchain Identity,90.57,458.03,0.269,62.2
+Blockchain Identity,91.8,424.34,0.295,67.4
+Proposed Framework,99.2,362.58,0.199,86.0
+Baseline PKI,74.66,320.5,0.253,78.0
+Proposed Framework,86.14,398.43,0.001,78.6
+Baseline PKI,64.97,291.59,0.184,55.8
+Baseline PKI,95.99,378.58,0.295,58.5
+Baseline PKI,99.71,380.33,0.152,41.6
+Proposed Framework,82.75,413.61,0.256,61.9
+Baseline PKI,113.61,515.58,0.295,79.6
+Federated Learning + Edge,71.61,373.54,0.216,75.2
+Proposed Framework,68.03,319.46,0.267,67.8
+Federated Learning + Edge,93.37,348.47,0.154,69.8
+Baseline PKI,105.71,243.86,0.229,63.1
+Blockchain Identity,115.26,308.32,0.311,72.0
+Baseline PKI,83.12,325.44,0.266,77.7
+Federated Learning + Edge,106.18,318.55,0.191,53.8
+Federated Learning + Edge,89.42,359.14,0.272,73.0
+Proposed Framework,87.41,300.65,0.321,79.3
+Blockchain Identity,103.25,417.26,0.045,65.8
+Proposed Framework,99.78,350.01,0.366,77.0
+Federated Learning + Edge,66.35,349.44,0.216,98.1
+Baseline PKI,112.15,330.33,0.293,69.0
+Blockchain Identity,110.7,359.31,0.37,73.9
+Baseline PKI,80.62,399.51,0.113,62.6
+Baseline PKI,95.94,297.97,0.179,71.8
+Blockchain Identity,97.41,310.51,0.221,74.6
+Proposed Framework,93.91,331.78,0.172,71.9
+Baseline PKI,81.75,269.25,0.423,59.8
+Federated Learning + Edge,79.93,300.84,0.164,72.1
+Baseline PKI,89.62,321.43,0.194,84.6
+Blockchain Identity,107.59,402.46,0.27,74.5
+Blockchain Identity,98.15,365.75,0.13,79.6
+Blockchain Identity,84.44,361.62,0.21,67.6
+Proposed Framework,101.58,401.05,0.282,77.5
+Baseline PKI,47.27,341.76,0.217,72.8
+Proposed Framework,107.23,373.43,0.241,60.5
+Proposed Framework,63.9,343.81,0.197,73.2
+Blockchain Identity,84.56,365.92,0.099,60.1
+Blockchain Identity,73.2,315.03,0.282,63.7
+Proposed Framework,70.58,203.67,0.425,71.9
+Baseline PKI,107.41,341.94,0.252,73.0
+Federated Learning + Edge,82.98,435.36,0.273,58.1
+Proposed Framework,95.2,405.57,0.319,80.5
+Baseline PKI,89.3,407.92,0.123,75.7
+Blockchain Identity,97.16,424.17,0.42,63.0
+Blockchain Identity,91.15,355.32,0.27,54.6
+Baseline PKI,70.76,361.84,0.413,68.6
+Federated Learning + Edge,104.94,312.94,0.177,65.5
+Blockchain Identity,82.59,331.04,0.432,71.1
+Blockchain Identity,66.65,386.95,0.328,66.4
+Blockchain Identity,83.58,422.23,0.305,49.9
+Baseline PKI,112.51,341.63,0.273,66.1
+Proposed Framework,102.75,322.99,0.225,66.9
+Blockchain Identity,84.77,350.03,0.37,76.3
+Proposed Framework,84.76,386.07,0.264,63.0
+Federated Learning + Edge,85.18,263.37,0.053,86.8
+Blockchain Identity,121.15,212.23,0.138,50.9
+Blockchain Identity,95.73,316.97,0.231,83.1
+Federated Learning + Edge,96.45,276.76,0.281,67.8
+Blockchain Identity,105.45,319.51,0.244,78.6
+Proposed Framework,93.58,341.13,0.372,70.8
+Baseline PKI,86.11,322.81,0.055,81.4
+Proposed Framework,87.05,437.15,0.264,66.1
+Baseline PKI,88.93,369.6,0.068,59.0
+Baseline PKI,89.44,368.03,0.326,84.2
+Proposed Framework,100.91,387.33,0.241,68.9
+Proposed Framework,90.78,281.67,0.292,72.2
+Proposed Framework,100.99,412.35,0.164,82.3
+Proposed Framework,88.79,345.45,0.378,59.7
+Federated Learning + Edge,91.18,390.23,0.354,76.0
+Blockchain Identity,60.03,285.69,0.308,64.1
+Baseline PKI,103.74,256.77,0.237,68.7
+Proposed Framework,95.2,399.07,0.308,70.7
+Proposed Framework,104.97,372.58,0.179,55.0
+Proposed Framework,46.56,295.88,0.336,62.2
+Federated Learning + Edge,121.33,297.82,0.415,83.5
+Proposed Framework,87.91,417.53,0.357,78.9
+Proposed Framework,106.62,278.64,0.177,69.4
+Proposed Framework,74.4,448.56,0.286,72.4
+Blockchain Identity,99.19,295.96,0.121,67.1
+Federated Learning + Edge,74.2,388.3,0.307,83.6
+Proposed Framework,80.64,330.28,0.295,68.0
+Baseline PKI,118.71,386.19,0.063,72.3
+Baseline PKI,87.14,317.35,0.134,81.5
+Baseline PKI,93.26,340.23,0.222,62.2
+Federated Learning + Edge,103.05,352.46,0.22,85.6
+Federated Learning + Edge,97.44,289.87,0.129,54.7
+Baseline PKI,92.26,394.45,0.289,86.3
+Proposed Framework,95.47,319.21,0.275,66.3
+Federated Learning + Edge,126.05,336.28,0.231,67.6
+Baseline PKI,89.14,290.34,0.174,51.1
+Baseline PKI,93.02,196.26,0.355,65.5
+Proposed Framework,105.76,338.54,0.416,59.6
+Blockchain Identity,106.58,494.76,0.202,63.9
+Federated Learning + Edge,107.81,397.08,0.189,68.6
+Proposed Framework,99.58,348.84,0.299,79.6
+Baseline PKI,72.85,334.23,0.214,72.1
+Baseline PKI,114.5,351.35,0.236,73.1
+Proposed Framework,72.8,382.83,0.324,59.0
+Federated Learning + Edge,94.54,279.15,0.059,61.2
+Blockchain Identity,78.69,416.86,0.382,88.0
+Blockchain Identity,89.04,392.92,0.257,62.6
+Baseline PKI,94.93,393.09,0.209,86.6
+Federated Learning + Edge,94.82,376.31,0.241,67.6
+Blockchain Identity,96.33,351.18,0.246,70.0
+Federated Learning + Edge,114.21,390.37,0.077,80.7
+Federated Learning + Edge,96.8,385.51,0.399,82.7
+Baseline PKI,86.34,328.76,0.254,68.9
+Blockchain Identity,104.46,315.58,0.294,66.1
+Proposed Framework,107.84,356.11,0.345,69.4
+Baseline PKI,71.59,442.94,0.148,73.4
+Blockchain Identity,98.96,275.65,0.297,78.9
+Blockchain Identity,100.52,261.95,0.223,70.0
+Blockchain Identity,85.54,359.89,0.335,76.2
+Blockchain Identity,110.64,353.05,0.037,86.4
+Blockchain Identity,87.75,360.4,0.24,73.8
+Federated Learning + Edge,91.88,364.64,0.19,73.1
+Baseline PKI,87.4,336.61,0.293,54.8
+Federated Learning + Edge,90.23,439.39,0.297,43.7
+Proposed Framework,73.56,253.95,0.179,73.9
+Blockchain Identity,68.4,300.29,0.179,69.1
+Baseline PKI,113.92,343.8,0.239,64.9
+Blockchain Identity,77.3,251.41,0.16,72.4
+Baseline PKI,75.13,339.45,0.334,69.4
+Federated Learning + Edge,57.7,449.69,0.213,81.3
+Baseline PKI,80.42,351.25,0.0,70.9
+Proposed Framework,70.15,363.84,0.213,62.5
+Proposed Framework,114.63,274.39,0.146,79.9
+Baseline PKI,105.15,313.02,0.087,67.8
+Baseline PKI,79.68,327.49,0.126,75.3
+Baseline PKI,123.79,330.94,0.261,65.2
+Baseline PKI,104.73,426.9,0.383,63.5
+Proposed Framework,85.13,383.46,0.281,70.8
+Blockchain Identity,52.51,283.31,0.189,70.1
+Baseline PKI,124.36,364.79,0.296,74.8
+Baseline PKI,69.16,379.89,0.204,67.3
+Proposed Framework,65.32,418.41,0.181,51.6
+Proposed Framework,105.34,444.83,0.135,65.7
+Federated Learning + Edge,126.6,289.09,0.075,77.9
+Baseline PKI,110.76,301.35,0.211,67.0
+Federated Learning + Edge,98.46,274.55,0.266,67.5
+Proposed Framework,98.92,335.96,0.24,79.9
+Proposed Framework,102.8,377.98,0.208,62.9
+Blockchain Identity,101.38,409.24,0.155,54.6
+Baseline PKI,94.22,345.44,0.311,68.4
+Federated Learning + Edge,91.56,330.81,0.118,65.2
+Proposed Framework,89.06,359.11,0.328,60.3
+Proposed Framework,78.69,299.89,0.15,68.2
+Federated Learning + Edge,85.79,475.37,0.175,74.9
+Blockchain Identity,64.61,253.54,0.103,69.9
+Proposed Framework,88.52,361.08,0.2,73.1
+Baseline PKI,75.17,471.42,0.348,88.1
+Proposed Framework,73.45,350.41,0.302,66.6
+Baseline PKI,92.7,338.6,0.348,72.8
+Federated Learning + Edge,110.88,328.55,0.302,64.9
+Baseline PKI,103.77,339.18,0.14,61.5
+Federated Learning + Edge,66.44,432.37,0.217,64.2
+Baseline PKI,75.16,217.29,0.172,65.2
+Federated Learning + Edge,104.11,442.01,0.383,73.6
+Baseline PKI,75.26,264.56,0.13,93.5
+Blockchain Identity,86.63,334.0,0.339,62.8
+Baseline PKI,98.25,324.25,0.339,65.8
+Baseline PKI,75.47,385.31,0.433,69.4
+Blockchain Identity,91.58,254.11,0.209,74.0
+Proposed Framework,69.99,377.73,0.321,72.6
+Proposed Framework,80.98,471.46,0.478,82.8
+Baseline PKI,94.8,268.21,0.188,45.7
+Blockchain Identity,66.11,361.38,0.096,46.1
+Baseline PKI,96.61,310.28,0.062,65.0
+Federated Learning + Edge,89.71,375.55,0.321,81.0
+Federated Learning + Edge,98.29,351.15,0.062,54.3
+Baseline PKI,93.36,311.51,0.213,39.9
+Proposed Framework,110.46,379.27,0.294,75.7
+Proposed Framework,91.88,458.26,0.269,72.4
+Baseline PKI,83.56,338.55,0.293,59.1
+Baseline PKI,91.83,393.19,0.272,60.1
+Federated Learning + Edge,98.15,272.4,0.378,60.3
+Proposed Framework,90.73,292.61,0.155,71.1
+Baseline PKI,90.61,378.34,0.182,63.7
+Federated Learning + Edge,79.47,439.05,0.173,74.9
+Proposed Framework,80.06,371.34,0.333,41.5
+Blockchain Identity,68.96,331.22,0.34,61.4
+Federated Learning + Edge,116.24,349.96,0.295,58.7
+Proposed Framework,71.34,274.98,0.368,67.4
+Proposed Framework,79.61,386.27,0.132,64.6
+Federated Learning + Edge,79.22,402.94,0.417,78.0
+Blockchain Identity,103.42,322.87,0.402,51.4
+Federated Learning + Edge,85.58,321.8,0.324,70.5
+Proposed Framework,108.72,365.95,0.428,75.6
+Baseline PKI,79.9,323.8,0.084,88.6
+Baseline PKI,94.18,346.03,0.198,65.2
+Federated Learning + Edge,77.47,475.98,0.176,73.2
+Proposed Framework,122.18,335.18,0.322,52.0
+Baseline PKI,72.19,328.5,0.145,46.1
+Proposed Framework,94.65,311.15,0.326,78.4
+Federated Learning + Edge,99.51,394.65,0.387,69.9
+Baseline PKI,96.21,339.13,0.32,81.8
+Proposed Framework,87.22,311.04,0.278,56.3
+Baseline PKI,88.05,429.28,0.151,75.2
+Federated Learning + Edge,90.66,435.18,0.165,88.7
+Proposed Framework,87.79,313.97,0.375,74.2
+Baseline PKI,104.46,238.01,0.328,72.8
+Federated Learning + Edge,123.16,410.45,0.246,70.1
+Baseline PKI,81.64,308.92,0.208,54.3
+Baseline PKI,69.45,397.44,0.047,83.6
+Blockchain Identity,88.68,231.79,0.143,63.9
+Blockchain Identity,128.7,403.56,0.441,75.0
+Federated Learning + Edge,77.94,277.33,0.122,54.4
+Blockchain Identity,114.59,393.85,0.269,58.2
+Federated Learning + Edge,115.17,350.86,0.351,84.4
+Blockchain Identity,81.7,292.76,0.125,66.5
+Baseline PKI,98.53,325.58,0.268,84.5
+Federated Learning + Edge,114.43,391.18,0.344,69.2
+Federated Learning + Edge,84.31,356.35,0.251,51.6
+Baseline PKI,86.95,385.06,0.537,78.9
+Federated Learning + Edge,81.27,468.59,0.083,64.1
+Federated Learning + Edge,74.78,256.15,0.356,77.0
+Blockchain Identity,80.26,447.03,0.233,70.3
+Federated Learning + Edge,71.64,356.26,0.327,54.6
+Proposed Framework,90.51,296.07,0.294,71.6
+Baseline PKI,78.45,270.18,0.177,92.0
+Blockchain Identity,93.51,338.65,0.273,74.9
+Blockchain Identity,66.66,405.3,0.064,69.4
+Proposed Framework,94.96,342.35,0.31,80.8
+Baseline PKI,102.5,440.67,0.28,72.1
+Baseline PKI,60.09,262.93,0.314,72.1
+Blockchain Identity,95.61,349.27,0.356,59.1
+Federated Learning + Edge,108.42,274.86,0.287,72.3
+Blockchain Identity,71.86,371.82,0.265,80.4
+Baseline PKI,115.09,403.21,0.162,61.6
+Proposed Framework,96.29,324.75,0.179,84.2
+Blockchain Identity,79.42,193.75,0.369,69.1
+Baseline PKI,89.16,361.94,0.394,61.1
+Blockchain Identity,98.37,376.2,0.226,80.0
+Federated Learning + Edge,91.14,374.26,0.255,67.1
+Blockchain Identity,98.08,424.15,0.16,77.6
+Blockchain Identity,76.19,285.74,0.367,67.1
+Baseline PKI,92.54,390.81,0.317,69.4
+Baseline PKI,68.79,421.55,0.444,74.9
+Baseline PKI,88.33,243.28,0.162,72.9
+Blockchain Identity,76.44,369.18,0.212,50.0
+Federated Learning + Edge,78.97,319.75,0.273,58.8
+Proposed Framework,108.54,345.11,0.315,79.3
+Proposed Framework,106.37,370.86,0.228,68.7
+Baseline PKI,99.14,320.77,0.163,64.8
+Baseline PKI,73.62,309.46,0.338,56.4
+Blockchain Identity,85.25,352.05,0.322,59.2
+Proposed Framework,108.2,284.77,0.158,49.8
+Baseline PKI,92.13,284.85,0.386,69.0
+Federated Learning + Edge,124.79,390.76,0.367,64.0
+Federated Learning + Edge,95.9,281.07,0.263,60.3
+Baseline PKI,92.88,389.98,0.258,69.3
+Baseline PKI,85.36,377.76,0.305,73.6
+Proposed Framework,92.0,246.45,0.164,90.9
+Proposed Framework,87.71,309.35,0.253,54.9
+Blockchain Identity,100.62,421.65,0.035,81.6
+Proposed Framework,104.35,291.13,0.338,79.7
+Federated Learning + Edge,78.21,322.14,0.094,62.2
+Federated Learning + Edge,70.03,377.72,0.4,72.0
+Baseline PKI,62.46,397.0,0.217,65.4
+Proposed Framework,97.62,334.91,0.229,71.9
+Blockchain Identity,73.45,314.15,0.187,85.1
+Federated Learning + Edge,57.71,435.34,0.221,76.1
+Federated Learning + Edge,95.83,454.33,0.392,75.1
+Blockchain Identity,127.39,408.73,0.001,65.7
+Blockchain Identity,89.91,355.12,0.378,55.2
+Federated Learning + Edge,102.58,301.5,0.284,67.9
+Federated Learning + Edge,91.23,300.17,0.129,82.1
+Blockchain Identity,88.52,381.35,0.142,54.7
+Federated Learning + Edge,103.79,375.1,0.418,59.4
+Baseline PKI,85.65,434.1,0.155,71.3
+Baseline PKI,94.01,389.03,0.135,60.2
+Blockchain Identity,94.83,259.82,0.364,62.1
+Proposed Framework,79.98,413.12,0.284,65.8
+Blockchain Identity,104.88,290.12,0.156,56.3
+Blockchain Identity,87.38,326.96,0.272,60.3
+Proposed Framework,78.66,365.01,0.147,77.0
+Proposed Framework,98.05,469.74,0.36,56.9
+Proposed Framework,76.52,536.6,0.356,54.0
+Baseline PKI,90.42,386.4,0.303,63.7
+Federated Learning + Edge,89.86,339.01,0.286,77.3
+Baseline PKI,106.29,382.07,0.426,68.0
+Federated Learning + Edge,97.12,403.26,0.25,65.4
+Baseline PKI,89.62,330.76,0.132,70.4
+Federated Learning + Edge,102.27,457.71,0.295,52.5
+Baseline PKI,110.85,363.8,0.459,74.9
+Proposed Framework,98.37,379.86,0.149,73.8
+Blockchain Identity,90.16,389.96,0.214,65.9
+Baseline PKI,70.32,375.3,0.292,80.1
+Federated Learning + Edge,74.02,400.34,0.245,58.7
+Proposed Framework,85.42,312.96,0.152,81.3
+Baseline PKI,80.86,316.5,0.362,71.5
+Baseline PKI,87.2,283.99,0.482,66.6
+Proposed Framework,90.85,376.37,0.27,69.8
+Baseline PKI,97.95,396.74,0.16,68.9
+Blockchain Identity,88.94,377.47,0.095,82.2
+Baseline PKI,97.3,450.47,0.276,59.2
+Blockchain Identity,90.97,349.66,0.36,62.4
+Blockchain Identity,60.37,390.12,0.298,80.4
+Proposed Framework,75.91,284.5,0.25,64.0
+Baseline PKI,87.84,326.77,0.191,79.0
+Proposed Framework,71.85,391.73,0.141,87.0
+Baseline PKI,99.0,400.95,0.333,66.0
+Baseline PKI,112.96,332.36,0.341,76.8
+Federated Learning + Edge,108.28,345.7,0.095,58.5
+Baseline PKI,86.8,258.93,0.409,77.5
+Proposed Framework,112.36,328.58,0.307,72.0
+Blockchain Identity,92.23,403.42,0.39,74.7
+Baseline PKI,84.94,384.51,0.116,63.5
+Federated Learning + Edge,80.8,380.04,0.113,53.4
+Proposed Framework,85.46,352.99,0.235,75.0
+Baseline PKI,84.18,350.42,0.3,49.4
+Proposed Framework,92.56,310.38,0.43,66.8
+Federated Learning + Edge,92.41,391.93,0.321,79.4
+Federated Learning + Edge,90.05,375.26,0.226,71.9
+Proposed Framework,96.55,379.52,0.147,89.5
+Baseline PKI,107.86,318.44,0.373,80.3
+Blockchain Identity,104.24,220.8,0.154,63.5
+Federated Learning + Edge,67.73,415.83,0.413,70.3
+Baseline PKI,51.69,321.27,0.222,69.5
+Baseline PKI,104.01,298.23,0.409,54.2
+Blockchain Identity,69.5,391.61,0.318,60.6
+Federated Learning + Edge,86.63,326.48,0.236,64.4
+Federated Learning + Edge,72.45,413.6,0.198,49.6
+Baseline PKI,62.97,387.02,0.216,70.5
+Baseline PKI,98.12,391.01,0.293,67.5
+Blockchain Identity,101.39,268.04,0.258,53.3
+Blockchain Identity,81.35,422.72,0.191,74.0
+Federated Learning + Edge,51.13,365.68,0.233,77.2
+Proposed Framework,81.81,327.84,0.258,72.3
+Federated Learning + Edge,95.88,358.6,0.037,66.8
+Baseline PKI,67.82,243.43,0.296,75.9
+Federated Learning + Edge,92.75,374.52,0.152,76.8
+Proposed Framework,89.77,288.24,0.135,73.1
+Blockchain Identity,98.69,268.84,0.081,61.8
+Proposed Framework,91.79,258.66,0.071,72.8
+Proposed Framework,75.4,416.76,0.114,82.0
+Proposed Framework,107.95,312.24,0.179,64.0
+Blockchain Identity,87.62,442.02,0.445,91.0
+Proposed Framework,89.59,317.85,0.197,64.7
+Proposed Framework,76.0,247.56,0.268,70.3
+Proposed Framework,83.35,283.01,0.29,63.3
+Baseline PKI,76.73,424.15,0.263,72.2
+Proposed Framework,87.41,340.65,0.242,52.6
+Blockchain Identity,115.68,317.1,0.13,64.5
+Proposed Framework,69.42,359.6,0.395,59.1
+Proposed Framework,65.8,380.11,0.431,71.4
+Blockchain Identity,112.07,417.04,0.082,79.9
+Proposed Framework,86.86,436.91,0.148,76.5
+Blockchain Identity,79.96,328.41,0.222,46.3
+Proposed Framework,105.6,270.44,0.154,90.4
+Blockchain Identity,80.92,325.19,0.301,73.0
+Proposed Framework,117.39,365.62,0.177,62.2
+Proposed Framework,100.17,292.17,0.467,71.6
+Baseline PKI,82.68,292.57,0.369,71.8
+Baseline PKI,122.36,370.63,0.271,63.3
+Proposed Framework,80.91,347.08,0.353,72.0
+Proposed Framework,101.13,351.97,0.361,63.9
+Federated Learning + Edge,94.49,304.49,0.194,66.0
